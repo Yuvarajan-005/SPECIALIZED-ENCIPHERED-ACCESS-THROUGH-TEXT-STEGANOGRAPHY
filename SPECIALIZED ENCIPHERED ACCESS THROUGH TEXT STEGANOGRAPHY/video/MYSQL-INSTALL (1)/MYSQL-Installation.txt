@@ -1,0 +1,44 @@
+
+INSTALLING MYSQL ON YOUR DEVICE :
+----------------------------------------------------------->
+Pre Requests:
+	- Check weather your system already having MySql installed.
+		- If it is installed leave as it is. Don't try to install newly.
+	- Kindly follow each every steps carefully throughout the installation.Dont Skip Any Steps.
+------------------------------------------------------------>
+
+Go to your Mysql Zip file.
+
+	- Extract files from your Zip File Using WinRar. (Right Click -> Select Extract to ____) 
+	- Double click on Setup file to start installation.
+	- Select - complete option.
+	- Click on Next for the further Steps.
+
+MySql configuration (Next step after installation):
+
+	- Give Next for the furuther proceedings.
+	- Make sure your Port number 3306.
+	- Enable Firewall exception option. And Click Next.
+	
+	- ***MUST***( Dont Give any other username and Password )
+
+		- UserName : root
+		- Password : root
+	- enable root access.
+
+	- Click on Next and Execute.
+	- Wait until the four options got checked and enabled.
+
+	- Now the installation is over.
+
+CHECKING :
+
+	- Open search Option in your Windows.
+	- Type mysql and And Select - Mysql Command Line Prompt.
+	- On the command line screen enter the password : root.
+	- If it shows like in the video your installation is complete.
+
+	- The installation and checking is completed.
+
+
+--------------------------- End -----------------------------------------------------    
